@@ -1,6 +1,6 @@
 first year undergraduate student interested in ai/ml 
 
-currenly working in a fill-in-the-middle completion model for [Typst](typst.app)
+currenly working on a [fill-in-the-middle completion model for Typst](https://github.com/monicafaye/typst-fim)
 
 
 ```                                                    ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
